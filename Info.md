@@ -2,8 +2,6 @@
 基于键值对形式的二进制数据包生成解析工具, 方便在网络上传输数据.
 
 ## 基本信息
-* 示例代码: [`Program.cs`](https://github.com/afxres/packet/blob/master/Exchange/Sample/Program.cs)
-* 单元测试: [`Entrance.cs`](https://github.com/afxres/packet/blob/master/Exchange/Testing/Entrance.cs)
 * NuGet Package: [`Mikodev.Exchange`](https://www.nuget.org/packages/Mikodev.Exchange/)
 
 ### 支持的类型 (可自定义类型转换器)
